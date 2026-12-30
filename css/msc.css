@@ -1,0 +1,275 @@
+/* ==========================================================================
+   PUMEN SHIPPING & LOGISTICS — MSC-INSPIRED CORPORATE MARITIME EDITION
+   Option B Preview Stylesheet (msc-preview.html)
+   ========================================================================== */
+
+:root {
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+}
+
+/* 1. MSC-Style Top Utility Bar + Crisp White Corporate Header */
+.msc-utility-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 34px;
+  background: #111827;
+  color: #E5E7EB;
+  font-size: 0.74rem;
+  z-index: 1002;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.msc-utility-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.msc-utility-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #9CA3AF;
+}
+
+.msc-utility-links a:hover {
+  color: #FFFFFF;
+}
+
+.msc-switch-link {
+  color: #FBBC05 !important;
+  font-weight: 600;
+}
+
+.navbar.msc-navbar,
+.navbar.msc-navbar.at-top,
+.navbar.msc-navbar.scrolled {
+  top: 34px;
+  height: 70px;
+  background: #FFFFFF;
+  color: #172033;
+  border-bottom: 1px solid #E5E7EB;
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+}
+
+.navbar.msc-navbar .brand-logo,
+.navbar.msc-navbar.at-top .brand-logo {
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
+}
+
+.navbar.msc-navbar .nav-link {
+  color: #334155;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.navbar.msc-navbar .nav-link:hover,
+.navbar.msc-navbar .nav-link.active {
+  color: #172033;
+  box-shadow: inset 0 -2px 0 #FBBC05;
+}
+
+.navbar.msc-navbar .nav-cta-desktop,
+.msc-qbtn {
+  border-radius: 4px;
+  background: #172033;
+  color: #FFFFFF;
+  border: 1px solid #172033;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.navbar.msc-navbar .nav-cta-desktop:hover,
+.msc-qbtn:hover {
+  background: #4285F4;
+  border-color: #4285F4;
+}
+
+.navbar.msc-navbar .mobile-menu-btn {
+  color: #172033;
+  border-color: #E5E7EB;
+}
+
+/* 2. Hero Adjustments + MSC Overlapping Bottom Quickbar */
+.hero {
+  padding-top: 164px;
+  padding-bottom: 132px;
+}
+
+.hero-pill {
+  border-radius: 4px;
+  border-left: 3px solid #FBBC05;
+  background: rgba(17, 24, 39, 0.72);
+}
+
+.btn {
+  border-radius: 4px;
+}
+
+.msc-quickbar-wrap {
+  position: relative;
+  z-index: 20;
+  margin-top: -58px;
+  margin-bottom: 12px;
+}
+
+.msc-quickbar {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  box-shadow: 0 20px 50px -16px rgba(15, 23, 42, 0.18);
+  overflow: hidden;
+}
+
+.msc-quickbar-tabs {
+  display: flex;
+  border-bottom: 1px solid #E5E7EB;
+  background: #F8F9FA;
+}
+
+.msc-qtab {
+  padding: 14px 24px;
+  border: none;
+  background: transparent;
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748B;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.msc-qtab.is-active {
+  background: #FFFFFF;
+  color: #172033;
+  border-bottom-color: #FBBC05;
+}
+
+.msc-quickbar-body {
+  padding: 22px 24px;
+}
+
+.msc-qpane {
+  display: none;
+}
+
+.msc-qpane.is-active {
+  display: block;
+}
+
+.msc-qform-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.9fr auto;
+  gap: 14px;
+  align-items: end;
+}
+
+.msc-qfield label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748B;
+  margin-bottom: 6px;
+}
+
+.msc-qfield input,
+.msc-qfield select {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #D1D5DB;
+  border-radius: 4px;
+  background: #FFFFFF;
+  color: #172033;
+  font-size: 0.9rem;
+}
+
+.msc-qroutes-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.92rem;
+  color: #334155;
+}
+
+/* 3. MSC Architectural Card Geometry */
+.bento-card,
+.ie-block,
+.why-card,
+.export-card,
+.contact-form-card,
+.network-map-card,
+.corridor-btn,
+.indian-gateways-bar,
+.pillar-item {
+  border-radius: 6px;
+}
+
+.bento-card {
+  border-top: 3px solid #E5E7EB;
+}
+
+.bento-card:hover {
+  border-top-color: #FBBC05;
+}
+
+.eyebrow-dot {
+  background: #FBBC05;
+}
+
+/* 4. Responsive MSC Adjustments */
+@media (max-width: 1023px) {
+  .msc-utility-bar span:first-child {
+    display: none;
+  }
+  .msc-qform-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .msc-utility-bar {
+    display: none;
+  }
+  .navbar.msc-navbar,
+  .navbar.msc-navbar.at-top,
+  .navbar.msc-navbar.scrolled {
+    top: 0;
+  }
+  .hero {
+    padding-top: 112px;
+    padding-bottom: 96px;
+  }
+  .msc-quickbar-wrap {
+    margin-top: -32px;
+  }
+  .msc-quickbar-tabs {
+    overflow-x: auto;
+  }
+  .msc-qtab {
+    padding: 12px 14px;
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+  .msc-qform-row {
+    grid-template-columns: 1fr;
+  }
+}
